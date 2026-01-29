@@ -21,4 +21,45 @@ Descripción: El usuario se registra y recibe una confirmacion
 TC07 - Funcionamiento del sistema
 Descripción: Funcionamiento del sistema con login con credenciales validas
 
+TC08 - Contraseña valida
+Descripción: Comprobar ingreso con contraseña valida
+
+TC09 - Contraseña invalido
+Descripción: Validar rechazo cuando no haya contraseña
+
+TC10 - Contraseña debil
+Descripción: Validar rechazo cuando la contraseña tenga una seguridad critica
+
+TC11 - Login valido
+Descripción: Comprobar ingreso con credenciales validas
+
+TC12 - Login sin contraseña
+Descripción: Validar rechazo por el campo vacio
+
+TC13 - Registro valido
+Descripción: Comprobar ingreso con todos los datos obligatorios
+
+TC14 - Registro sin email
+Descripción: Validar rechazo al no completar con un email
+
+TC15 - Logout
+Descripción: Validar el cierre de sesion
+
+TC16 - Sesión expirada
+Descripción: Validar el cierre de sesión por inactividad
+
+TC17 - Campo obligatorio vacío
+Descripción: Validar rechazo por campo sin rellenar
+
+TC18 - Numero de teléfono relleno con letras
+Descripción: Validar rechazo por contener letras, se esperan numeros
+
+TC19 - Edad invalida
+Descripción: Validar rechazo a todas las edades menores a 18 años
+
+TC20 - DNI con simbolos
+Descripción: Validar rechazo al campo completado con signos y simbolos
+
+
+
 
