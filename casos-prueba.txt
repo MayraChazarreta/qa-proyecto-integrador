@@ -1,2 +1,24 @@
 Casos de prueba:
 
+TC01 - Error por email vacio
+Descripción: Validar rechazo cuando no haya email
+ 
+TC02 - Email valido
+Descripción: Comprobar ingreso con email valido
+
+TC03 - Error por email invalido
+Descripción: Validar rechazo cuando el email es invalido
+
+TC04 - Funcionamiento conjunto de las piezas
+Descripción: Verificar que todas las partes interactuen correctamente entre si
+
+TC05 - Funcionamiento del software completo
+Descripción: Validar el correcto flujo de principio a fin
+
+TC06 - Confirmacion de nuevo usuario
+Descripción: El usuario se registra y recibe una confirmacion
+
+TC07 - Funcionamiento del sistema
+Descripción: Funcionamiento del sistema con login con credenciales validas
+
+
